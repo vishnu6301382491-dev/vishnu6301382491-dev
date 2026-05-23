@@ -49,33 +49,37 @@ I'm a passionate Full Stack Developer and fresher eager to build scalable web ap
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vishnu6301382491-dev&show_icons=true&theme=radical&hide_border=true)
-
-</div>
-
-<div align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu6301382491-dev&layout=compact&theme=radical&hide_border=true)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vishnu6301382491-dev&show_icons=true&theme=radical&hide_border=true&count_private=true)](https://github.com/vishnu6301382491-dev)
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 💻 Top Languages
 
 <div align="center">
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=vishnu6301382491-dev&theme=radical&no-frame=true&row=2&column=3)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu6301382491-dev&layout=compact&theme=radical&hide_border=true)](https://github.com/vishnu6301382491-dev)
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## 🏆 GitHub Achievements
 
 <div align="center">
 
-![Contribution Snake Animation](https://github.com/vishnu6301382491-dev/vishnu6301382491-dev/blob/output/github-contribution-grid-snake.svg)
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=vishnu6301382491-dev&theme=radical&no-frame=true)](https://github.com/vishnu6301382491-dev)
+
+</div>
+
+---
+
+## 📈 GitHub Contribution Streak
+
+<div align="center">
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=vishnu6301382491-dev&theme=radical)](https://github.com/vishnu6301382491-dev)
 
 </div>
 
@@ -85,7 +89,7 @@ I'm a passionate Full Stack Developer and fresher eager to build scalable web ap
 
 <div align="center">
 
-![Visitor Badge](https://visitor-badge.glitch.me/badge?page_id=vishnu6301382491-dev.vishnu6301382491-dev)
+![Visitors](https://visitor-badge.glitch.me/badge?page_id=vishnu6301382491-dev&left_color=blue&right_color=green)
 
 </div>
 
@@ -93,6 +97,8 @@ I'm a passionate Full Stack Developer and fresher eager to build scalable web ap
 
 <div align="center">
 
-### ⭐ If you like my work, consider giving it a star! 
+### ⭐ Thanks for visiting my profile! Feel free to connect with me.
+
+**[LinkedIn](https://www.linkedin.com/in/vishnu-vardhan-reddy-chinnapareddy) • [Instagram](https://www.instagram.com/vishnu_reddy_4545) • [GitHub](https://github.com/vishnu6301382491-dev)**
 
 </div>
