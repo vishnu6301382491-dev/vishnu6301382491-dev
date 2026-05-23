@@ -9,7 +9,7 @@
 
 ## 👋 About Me
 
-Full-Stack Developer | CSE(Data Science) Student | Passionate about Web Development, AI & Real-World Problem Solving
+**Full-Stack Developer | CSE(Data Science) Student | Passionate about Web Development, AI & Real-World Problem Solving**
 
 I'm a passionate Full Stack Developer and fresher eager to build scalable web applications and solve real-world problems. I'm continuously learning new technologies in AI and web development to grow my skills.
 
@@ -25,9 +25,8 @@ I'm a passionate Full Stack Developer and fresher eager to build scalable web ap
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=for-the-badge&logo=mongodb&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Web Development](https://img.shields.io/badge/Web%20Development-FFA500?style=for-the-badge&logo=web&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![MS Word](https://img.shields.io/badge/MS%20Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
 
 </div>
 
@@ -45,60 +44,58 @@ I'm a passionate Full Stack Developer and fresher eager to build scalable web ap
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Overview
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vishnu6301382491-dev&show_icons=true&theme=radical&hide_border=true&count_private=true)](https://github.com/vishnu6301382491-dev)
+| Stat | Badge |
+|------|-------|
+| **Profile** | [![GitHub](https://img.shields.io/badge/GitHub-vishnu6301382491--dev-181717?style=flat&logo=github)](https://github.com/vishnu6301382491-dev) |
+| **Follow** | [![GitHub followers](https://img.shields.io/github/followers/vishnu6301382491-dev?style=social)](https://github.com/vishnu6301382491-dev) |
+| **Stars** | [![GitHub stars](https://img.shields.io/github/stars/vishnu6301382491-dev?style=social)](https://github.com/vishnu6301382491-dev) |
 
 </div>
 
 ---
 
-## 💻 Top Languages
+## 🏆 Achievements & Goals
 
-<div align="center">
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu6301382491-dev&layout=compact&theme=radical&hide_border=true)](https://github.com/vishnu6301382491-dev)
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=vishnu6301382491-dev&theme=radical&no-frame=true)](https://github.com/vishnu6301382491-dev)
-
-</div>
+- 🚀 Building scalable full-stack applications
+- 💡 Passionate about AI and Machine Learning
+- 📚 Continuously learning new technologies
+- 🤝 Open to collaborations and contributions
+- 🎯 Contributing to open-source projects
 
 ---
 
-## 📈 GitHub Contribution Streak
+## 💻 Programming Languages
 
-<div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=vishnu6301382491-dev&theme=radical)](https://github.com/vishnu6301382491-dev)
-
-</div>
+- **Backend:** Python, Java
+- **Frontend:** HTML, CSS, JavaScript
+- **Databases:** MySQL, MongoDB
+- **Tools:** Excel, MS Word
 
 ---
 
-## 👀 Profile Views
+## 📝 Recent Activity
 
-<div align="center">
-
-![Visitors](https://visitor-badge.glitch.me/badge?page_id=vishnu6301382491-dev&left_color=blue&right_color=green)
-
-</div>
+Visit my [GitHub profile](https://github.com/vishnu6301382491-dev) to see:
+- 📦 My repositories and projects
+- 🔄 Recent contributions
+- ⭐ Starred projects
+- 📊 Activity overview
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile! Feel free to connect with me.
+### 👨‍💻 Let's Connect & Collaborate!
 
 **[LinkedIn](https://www.linkedin.com/in/vishnu-vardhan-reddy-chinnapareddy) • [Instagram](https://www.instagram.com/vishnu_reddy_4545) • [GitHub](https://github.com/vishnu6301382491-dev)**
+
+---
+
+![Made with ❤️](https://img.shields.io/badge/Made%20with-❤️-red?style=flat)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026-blue?style=flat)
 
 </div>
