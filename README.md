@@ -13,6 +13,8 @@
 
 I'm a passionate Full Stack Developer and fresher eager to build scalable web applications and solve real-world problems. I'm continuously learning new technologies in AI and web development to grow my skills.
 
+🌐 **Live Portfolio:** [vishnu6301382491-dev.github.io/portfolio](https://vishnu6301382491-dev.github.io/portfolio/#)
+
 ---
 
 ## 🛠️ Tech Stack
@@ -36,8 +38,9 @@ I'm a passionate Full Stack Developer and fresher eager to build scalable web ap
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vishnu6301382491-dev.github.io/portfolio/#)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vishnu-vardhan-reddy-chinnapareddy)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vishnu_reddy_4545)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vishnu_reddy_4503?igsh=Z3U5bXl3MzhzZ2xt)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vishnu6301382491-dev)
 
 </div>
@@ -50,6 +53,7 @@ I'm a passionate Full Stack Developer and fresher eager to build scalable web ap
 
 | Stat | Badge |
 |------|-------|
+| **Portfolio** | [![Portfolio](https://img.shields.io/badge/Live%20Website-00D9FF?style=flat&logo=google-chrome)](https://vishnu6301382491-dev.github.io/portfolio/#) |
 | **Profile** | [![GitHub](https://img.shields.io/badge/GitHub-vishnu6301382491--dev-181717?style=flat&logo=github)](https://github.com/vishnu6301382491-dev) |
 | **Follow** | [![GitHub followers](https://img.shields.io/github/followers/vishnu6301382491-dev?style=social)](https://github.com/vishnu6301382491-dev) |
 | **Stars** | [![GitHub stars](https://img.shields.io/github/stars/vishnu6301382491-dev?style=social)](https://github.com/vishnu6301382491-dev) |
@@ -79,7 +83,7 @@ I'm a passionate Full Stack Developer and fresher eager to build scalable web ap
 
 ## 📝 Recent Activity
 
-Visit my [GitHub profile](https://github.com/vishnu6301382491-dev) to see:
+Visit my [GitHub profile](https://github.com/vishnu6301382491-dev) or [Live Portfolio](https://vishnu6301382491-dev.github.io/portfolio/#) to see:
 - 📦 My repositories and projects
 - 🔄 Recent contributions
 - ⭐ Starred projects
@@ -91,7 +95,7 @@ Visit my [GitHub profile](https://github.com/vishnu6301382491-dev) to see:
 
 ### 👨‍💻 Let's Connect & Collaborate!
 
-**[LinkedIn](https://www.linkedin.com/in/vishnu-vardhan-reddy-chinnapareddy) • [Instagram](https://www.instagram.com/vishnu_reddy_4545) • [GitHub](https://github.com/vishnu6301382491-dev)**
+**[Portfolio](https://vishnu6301382491-dev.github.io/portfolio/#) • [LinkedIn](https://www.linkedin.com/in/vishnu-vardhan-reddy-chinnapareddy) • [Instagram](https://www.instagram.com/vishnu_reddy_4503?igsh=Z3U5bXl3MzhzZ2xt) • [GitHub](https://github.com/vishnu6301382491-dev)**
 
 ---
 
